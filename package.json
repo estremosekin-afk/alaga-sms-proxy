@@ -1,0 +1,12 @@
+{
+  "name": "alaga-sms-proxy",
+  "version": "1.0.0",
+  "description": "SMS proxy server for Platform A.L.A.G.A.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": "18"
+  }
+}
